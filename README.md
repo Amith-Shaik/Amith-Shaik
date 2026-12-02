@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Amith Shaik 👋
 
-<!--
-**Amith-Shaik/Amith-Shaik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Automation Engineer (SDET) & IT/Network Support Professional** based in India (Ex-Amazon & Kelly Connect | B.Tech CSE | Two Post-Graduate Diplomas from Fanshawe College, Canada).
 
-Here are some ideas to get you started:
+- 🔭 **Currently building:** Automated E2E/API test suites with **Playwright, Selenium 4, Pytest, GitHub Actions CI**, and **Cisco Packet Tracer** network labs
+- 💼 **LinkedIn:** [linkedin.com/in/amithshaik](https://www.linkedin.com/in/amithshaik/)
+- 📫 **Email:** amithshaik999@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Portfolio Projects
+
+| Project | Stack | Focus |
+| :--- | :--- | :--- |
+| [playwright-ecommerce-qa-suite](https://github.com/Amith-Shaik/playwright-ecommerce-qa-suite) | Python, Playwright, Pytest, POM, CI | E2E & negative UI testing with HTML reports |
+| [selenium-pom-qa-framework](https://github.com/Amith-Shaik/selenium-pom-qa-framework) | Python, Selenium 4, Pytest, POM | Cross-browser `WebDriverWait` framework |
+| [pytest-api-security-suite](https://github.com/Amith-Shaik/pytest-api-security-suite) | Python, Pytest, Requests, CI | REST API schema, latency & 404 edge-case tests |
+| [netcheck-cli](https://github.com/Amith-Shaik/netcheck-cli) | Python (Stdlib), Sockets, SSL | DNS, ICMP latency, port audit & SSL expiry CLI |
+| [enterprise-multi-vlan-office-network](https://github.com/Amith-Shaik/enterprise-multi-vlan-office-network) | Cisco IOS, Packet Tracer | Multi-VLAN, Router-on-a-Stick, DHCP, NAT & ACLs |
